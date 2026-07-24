@@ -1,0 +1,401 @@
+id_propiedad,id_original,tipo,precio,sqfeet,beds,baths,region,estado_ubicacion,lat,longitud,admite_gatos,admite_perros,amueblada,opciones_lavanderia,opciones_parqueo,disponible
+P-00001,7049681896,townhouse,1195.0,1412.0,2,2.5,topeka,ks,39.0405,-95.7178,True,True,False,w/d in unit,attached garage,False
+P-00002,7041251838,apartment,815.0,600.0,1,1.0,raleigh / durham / CH,nc,35.7113,-78.6343,False,False,False,no especifica,no especifica,False
+P-00003,7035762083,townhouse,1600.0,2000.0,2,2.5,eastern CT,ct,41.3283,-72.1037,False,False,False,w/d in unit,attached garage,False
+P-00004,7043556796,apartment,1420.0,1050.0,2,2.0,dothan,al,30.1694,-85.7611,True,True,False,w/d in unit,off-street parking,False
+P-00005,7033361798,apartment,895.0,1000.0,2,1.5,syracuse,ny,43.1036,-76.1195,True,True,False,laundry in bldg,off-street parking,False
+P-00006,7033382874,apartment,861.0,1095.0,2,2.0,muskegon,mi,43.0378,-86.1912,True,True,False,w/d in unit,detached garage,True
+P-00007,7040597216,house,950.0,1254.0,3,1.5,indianapolis,in,39.8326,-86.0836,True,True,False,w/d in unit,attached garage,False
+P-00008,7010794227,manufactured,925.0,1216.0,3,2.0,gainesville,fl,29.6456,-82.4033,True,True,False,w/d hookups,carport,False
+P-00009,7042403285,apartment,1185.0,1044.0,2,2.0,sarasota-bradenton,fl,27.4544,-82.6358,True,True,False,w/d hookups,no especifica,False
+P-00010,7048517178,apartment,675.0,900.0,2,2.0,columbia / jeff city,mo,38.9076,-92.3282,True,True,False,w/d in unit,off-street parking,False
+P-00011,7049729558,apartment,1000.0,895.0,1,1.0,dallas / fort worth,tx,33.0051,-96.8438,True,True,False,no especifica,no especifica,False
+P-00012,7042036508,apartment,986.0,984.0,2,1.0,kennewick-pasco-richland,wa,32.6914,-97.2675,False,False,False,w/d hookups,off-street parking,False
+P-00013,7039744104,apartment,1300.0,840.0,2,1.0,seattle-tacoma,wa,47.2232,-122.447,True,False,False,w/d in unit,off-street parking,False
+P-00014,7037775120,apartment,899.0,1000.0,2,2.0,tri-cities,tn,36.5458,-82.5035,True,True,False,w/d hookups,no especifica,False
+P-00015,7031305777,apartment,729.0,814.0,2,1.0,college station,tx,30.7028,-95.542,True,True,False,laundry on site,off-street parking,False
+P-00016,7038546210,apartment,2100.0,756.0,2,1.0,boston,ma,42.317,-71.1133,False,False,False,laundry in bldg,street parking,True
+P-00017,7045976479,apartment,1117.0,860.0,2,2.0,ft myers / SW florida,fl,26.5917,-81.8819,True,True,False,w/d in unit,street parking,False
+P-00018,7048320297,apartment,840.0,730.0,1,1.0,fayetteville,ar,36.22,94.1248,True,True,False,w/d in unit,no especifica,False
+P-00019,7049682777,apartment,1600.0,1400.0,3,1.5,chicago,il,41.9699,-87.7603,False,False,False,laundry in bldg,street parking,True
+P-00020,7035260418,apartment,1025.0,1000.0,2,2.0,cincinnati,oh,39.0563,-84.4787,True,True,False,w/d hookups,off-street parking,False
+P-00021,7040063874,apartment,565.0,700.0,2,1.0,topeka,ks,39.0297,-95.6856,True,True,False,laundry on site,off-street parking,False
+P-00022,7042477302,apartment,875.0,663.0,1,1.0,corpus christi,tx,27.7391,-97.3679,True,True,False,no especifica,no especifica,False
+P-00023,7019227485,apartment,1499.0,1050.0,2,2.0,new haven,ct,41.3721,-72.9231,True,True,False,w/d in unit,off-street parking,False
+P-00024,7044526955,townhouse,1100.0,1650.0,2,2.0,baton rouge,la,30.4441,-91.1644,True,False,False,w/d hookups,carport,False
+P-00025,7037153491,apartment,900.0,800.0,2,0.0,toledo,oh,41.6557,-83.5461,True,True,True,laundry in bldg,no especifica,False
+P-00026,7037019309,apartment,670.0,720.0,1,1.0,sioux falls / SE SD,sd,43.5179,-96.7924,True,True,False,w/d in unit,detached garage,False
+P-00027,7045960146,apartment,575.0,750.0,2,2.0,topeka,ks,39.0142,-95.6981,True,True,False,laundry on site,off-street parking,False
+P-00028,7025123767,apartment,800.0,725.0,2,1.5,wichita falls,tx,33.9519,-98.5145,True,True,False,laundry on site,off-street parking,False
+P-00029,7023775725,apartment,899.0,1390.0,2,1.0,huntsville / decatur,al,34.6585,-86.5366,False,False,False,no especifica,no especifica,False
+P-00030,7047045430,apartment,1770.0,1230.0,2,2.0,fort collins / north CO,co,40.1524,-105.131,True,False,False,w/d in unit,off-street parking,False
+P-00031,7037840931,apartment,984.0,690.0,0,1.0,reading,pa,40.2995,-75.9876,True,True,False,laundry in bldg,off-street parking,False
+P-00032,7045277978,apartment,1479.0,1116.0,2,2.0,salt lake city,ut,40.5059,-111.895,True,True,False,w/d in unit,carport,False
+P-00033,7037276782,apartment,2300.0,1192.0,2,2.0,jersey shore,nj,40.2507,-74.0486,True,True,False,w/d in unit,street parking,False
+P-00034,7033504780,apartment,1350.0,1060.0,2,2.0,san marcos,tx,30.1204,-97.7433,False,False,False,no especifica,no especifica,False
+P-00035,7042701745,apartment,820.0,470.0,1,1.0,anchorage / mat-su,ak,61.1695,-149.838,True,True,False,laundry on site,no especifica,True
+P-00036,7051018370,apartment,2553.0,1010.0,2,2.0,seattle-tacoma,wa,47.6182,-122.157,True,True,False,w/d in unit,off-street parking,False
+P-00037,7039507651,townhouse,1699.0,1598.0,3,2.5,treasure coast,fl,27.3215,-80.403,True,True,False,w/d hookups,attached garage,False
+P-00038,7046953328,manufactured,1050.0,1232.0,3,2.0,lansing,mi,42.8227,-83.2302,True,True,False,w/d hookups,off-street parking,True
+P-00039,7044604143,apartment,580.0,778.0,2,2.0,eastern NC,nc,nan,nan,True,True,True,w/d in unit,no especifica,True
+P-00040,7048533931,apartment,675.0,700.0,2,1.0,el paso,tx,31.7089,-106.329,True,True,False,laundry on site,off-street parking,False
+P-00041,7037675402,apartment,1004.0,740.0,1,1.0,delaware,de,39.796,-75.4852,True,True,False,no especifica,no especifica,False
+P-00042,7048437397,apartment,1020.0,745.0,1,1.0,new orleans,la,29.8817,-90.0441,True,True,False,w/d in unit,off-street parking,False
+P-00043,7047396795,apartment,1050.0,1100.0,3,2.0,kennewick-pasco-richland,wa,46.0746,-119.086,False,False,False,w/d in unit,no especifica,False
+P-00044,7041397181,house,1265.0,1800.0,5,2.5,decatur,il,39.7292,-89.5685,True,True,False,no especifica,no especifica,False
+P-00045,7043855545,apartment,870.0,928.0,2,1.0,columbia,sc,34.0768,-80.9632,True,True,False,no especifica,no especifica,True
+P-00046,7032939589,apartment,1485.0,710.0,1,1.0,palm springs,ca,33.8426,-116.543,True,True,False,w/d in unit,carport,False
+P-00047,7049412498,apartment,1425.0,1022.0,2,2.0,spokane / coeur d'alene,id,47.6289,-117.551,True,True,False,w/d in unit,attached garage,True
+P-00048,7027192603,apartment,1275.0,979.0,2,2.0,provo / orem,ut,40.372,-111.733,True,True,False,w/d in unit,carport,False
+P-00049,7046917132,apartment,1525.0,1053.0,2,2.0,reno / tahoe,ca,39.6184,-119.672,True,True,False,w/d in unit,carport,False
+P-00050,7051087313,apartment,1195.0,860.0,2,2.0,reno / tahoe,nv,39.5445,-119.771,True,True,False,w/d in unit,no especifica,False
+P-00051,7033547283,apartment,1495.0,1150.0,1,1.0,harrisonburg,va,38.4489,-78.8714,True,True,False,w/d in unit,off-street parking,False
+P-00052,7043644388,apartment,975.0,1034.0,2,1.0,"quad cities, IA/IL",il,41.4906,-90.498,True,True,True,w/d in unit,attached garage,False
+P-00053,7032235284,apartment,1300.0,790.0,1,1.0,hilton head,sc,32.2161,-80.747,True,True,False,w/d in unit,no especifica,False
+P-00054,7032948489,apartment,1195.0,860.0,2,1.0,pittsburgh,pa,40.3323,-80.081,False,False,False,no especifica,no especifica,False
+P-00055,7049485126,house,2100.0,2254.0,3,2.5,orlando,fl,28.3932,-81.3622,False,False,False,no especifica,no especifica,False
+P-00056,7025821000,apartment,2276.0,1100.0,2,2.0,worcester / central MA,ma,42.375,-71.5582,False,False,False,w/d in unit,off-street parking,True
+P-00057,7044064806,apartment,1200.0,1300.0,3,1.0,albany,ny,42.7514,-73.6809,True,False,False,w/d hookups,street parking,False
+P-00058,7050930595,apartment,869.0,800.0,2,1.0,tulsa,ok,36.1277,-95.9377,True,True,False,w/d hookups,carport,False
+P-00059,7049278433,apartment,765.0,1000.0,2,1.5,akron / canton,oh,41.1404,-81.8584,True,True,False,w/d in unit,no especifica,False
+P-00060,7050411693,house,1860.0,1740.0,3,2.0,san antonio,tx,29.5334,-98.4975,True,True,False,w/d hookups,attached garage,False
+P-00061,7029813617,apartment,1292.0,942.0,2,2.0,provo / orem,ut,40.367,-111.774,False,False,False,no especifica,no especifica,False
+P-00062,7036395374,apartment,690.0,2000.0,4,1.0,champaign urbana,il,40.3107,-88.1462,True,True,False,no especifica,no especifica,False
+P-00063,7041463045,apartment,639.0,638.0,1,1.0,dayton / springfield,oh,39.6651,-84.2401,True,True,False,no especifica,carport,False
+P-00064,7032103570,apartment,895.0,1031.0,2,2.0,charlotte,nc,35.2541,-81.1087,True,True,False,w/d hookups,off-street parking,False
+P-00065,7049266868,apartment,2950.0,1200.0,2,2.0,chicago,il,41.8982,-87.6796,True,True,False,w/d in unit,street parking,False
+P-00066,7031499629,apartment,799.0,672.0,1,1.0,lakeland,fl,28.1097,-81.9696,True,True,False,w/d in unit,no especifica,False
+P-00067,7033891335,apartment,500.0,950.0,1,1.0,fredericksburg,va,38.2995,-77.4772,False,False,True,w/d in unit,attached garage,False
+P-00068,7041305794,apartment,699.0,700.0,1,1.0,detroit metro,mi,42.6369,-83.3168,True,False,False,laundry on site,off-street parking,False
+P-00069,7043491587,apartment,1060.0,1090.0,3,2.0,daytona beach,fl,29.2135,-81.0544,True,True,False,no especifica,no especifica,False
+P-00070,7049061809,apartment,945.0,905.0,1,1.0,omaha / council bluffs,ia,41.1762,-96.0159,False,False,False,no especifica,no especifica,False
+P-00071,7031112799,apartment,1684.0,1054.0,2,2.0,stockton,ca,38.0371,-121.264,True,True,False,w/d in unit,no especifica,False
+P-00072,7050927232,apartment,1139.0,1161.0,2,2.0,columbus,oh,40.0347,-82.8726,True,True,False,w/d hookups,off-street parking,False
+P-00073,7039022689,apartment,1380.0,966.0,2,2.0,frederick,md,39.4219,-77.4331,False,False,False,no especifica,no especifica,False
+P-00074,7047696750,house,1000.0,600.0,1,1.0,olympic peninsula,wa,48.0557,-123.918,False,False,False,laundry on site,off-street parking,False
+P-00075,7046023277,apartment,874.0,987.0,2,2.0,san antonio,tx,29.3595,-98.4499,False,False,False,no especifica,no especifica,False
+P-00076,7048254781,apartment,839.0,600.0,1,1.0,bloomington,in,39.1694,-86.4965,True,True,False,laundry on site,off-street parking,False
+P-00077,7026459738,apartment,685.0,924.0,2,2.0,sioux falls / SE SD,sd,43.5179,-96.7924,True,True,False,laundry in bldg,off-street parking,False
+P-00078,7042645683,apartment,1049.0,810.0,2,1.5,chattanooga,tn,35.1273,-85.2802,True,True,False,w/d hookups,carport,False
+P-00079,7036689998,apartment,1299.0,1309.0,3,2.5,fredericksburg,va,38.2753,-77.5337,True,True,False,w/d hookups,no especifica,False
+P-00080,7026842441,apartment,866.0,944.0,2,2.0,tyler / east TX,tx,32.3264,-95.3152,False,False,False,w/d hookups,off-street parking,False
+P-00081,7048587789,apartment,1465.0,1186.0,2,2.0,atlanta,ga,34.1088,-84.227,True,True,False,no especifica,no especifica,False
+P-00082,7031516528,apartment,935.0,1036.0,1,1.0,mobile,al,30.6692,-88.1975,True,True,False,w/d hookups,no especifica,False
+P-00083,7049168815,apartment,750.0,650.0,1,1.0,columbus,oh,40.081,-82.9383,True,True,False,w/d hookups,off-street parking,False
+P-00084,7026489420,apartment,1560.0,1260.0,3,2.0,kennewick-pasco-richland,wa,46.2522,-119.288,True,True,False,w/d in unit,attached garage,True
+P-00085,7037628930,apartment,2200.0,1510.0,2,1.0,new hampshire,nh,42.9937,-71.4727,True,True,False,w/d in unit,off-street parking,True
+P-00086,7049912967,apartment,1475.0,961.0,1,1.0,phoenix,az,33.5021,-111.909,True,False,False,no especifica,carport,False
+P-00087,7042517062,apartment,1550.0,820.0,1,1.0,orange county,ca,33.6483,-117.915,False,False,False,laundry on site,detached garage,False
+P-00088,7040962684,apartment,1745.0,1078.0,2,2.0,inland empire,ca,33.9377,-117.185,True,True,False,w/d in unit,carport,False
+P-00089,7042117414,apartment,1235.0,1250.0,3,2.0,memphis,tn,35.2037,-89.7583,True,True,False,no especifica,no especifica,False
+P-00090,7034715779,apartment,1100.0,1160.0,2,2.0,akron / canton,oh,41.1379,-81.5409,True,True,False,w/d in unit,off-street parking,False
+P-00091,7044736027,townhouse,800.0,1000.0,2,2.0,harrisburg,pa,40.2782,-76.7094,True,True,False,no especifica,no especifica,False
+P-00092,7039702332,apartment,655.0,684.0,1,1.0,killeen / temple / ft hood,tx,31.116,-97.6847,False,False,False,no especifica,no especifica,False
+P-00093,7047189479,apartment,1465.0,1063.0,2,2.0,dallas / fort worth,tx,32.9682,-96.7942,True,True,False,w/d hookups,no especifica,False
+P-00094,7047602550,apartment,1112.0,1112.0,3,2.0,kennewick-pasco-richland,wa,46.3844,-118.944,True,True,False,w/d in unit,carport,False
+P-00095,7050339433,apartment,1175.0,1133.0,2,2.0,chattanooga,tn,35.0781,-85.0635,True,True,False,w/d in unit,attached garage,False
+P-00096,7039691985,apartment,649.0,948.0,2,2.0,memphis,tn,35.0518,-89.918,True,True,False,w/d hookups,off-street parking,True
+P-00097,7027778056,apartment,925.0,470.0,1,1.0,anchorage / mat-su,ak,61.1695,-149.838,True,True,False,laundry on site,no especifica,True
+P-00098,7043136458,apartment,1295.0,759.0,1,1.0,boulder,co,39.9483,-105.122,True,True,False,w/d in unit,attached garage,False
+P-00099,7051041507,apartment,1380.0,1000.0,2,2.0,portland,or,45.712,-122.632,True,True,False,w/d in unit,carport,True
+P-00100,7041446767,apartment,1475.0,796.0,2,2.0,anchorage / mat-su,ak,61.1517,-149.886,False,False,False,w/d in unit,attached garage,False
+P-00101,7043378062,apartment,909.0,675.0,1,1.0,augusta,ga,33.4717,-82.0834,True,True,False,w/d in unit,off-street parking,True
+P-00102,7049631276,apartment,1275.0,850.0,2,1.0,"washington, DC",dc,39.2051,-76.8322,True,True,False,w/d in unit,street parking,False
+P-00103,7033621081,house,1800.0,600.0,2,1.0,hawaii,hi,21.3305,-157.864,False,False,False,laundry on site,detached garage,False
+P-00104,7042659639,apartment,1150.0,955.0,2,2.0,salem,or,44.9588,-122.991,True,True,False,w/d in unit,off-street parking,True
+P-00105,7042500690,apartment,1199.0,1547.0,3,2.0,chattanooga,tn,35.0591,-85.1282,True,True,False,w/d hookups,off-street parking,False
+P-00106,7042663463,apartment,1193.0,829.0,1,1.0,fort collins / north CO,co,40.4062,-105.03,False,False,False,no especifica,no especifica,False
+P-00107,7022447920,house,850.0,1200.0,4,2.0,gulfport / biloxi,ms,30.2956,-89.4632,True,True,False,w/d hookups,off-street parking,False
+P-00108,7035949091,apartment,1100.0,865.0,2,2.0,fresno / madera,ca,36.7869,-119.837,False,False,False,laundry on site,carport,True
+P-00109,7050718024,apartment,929.0,1050.0,2,2.0,louisville,ky,38.185,-85.6269,True,True,False,w/d hookups,no especifica,True
+P-00110,7039983672,apartment,595.0,685.0,1,1.0,fayetteville,nc,35.0589,-79.0061,False,False,False,no especifica,no especifica,False
+P-00111,7038158018,apartment,610.0,600.0,1,1.0,lawrence,ks,38.9523,-95.2359,False,False,False,laundry in bldg,off-street parking,False
+P-00112,7044807117,apartment,759.0,700.0,1,1.0,hattiesburg,ms,31.3041,-89.3252,True,True,False,laundry on site,no especifica,False
+P-00113,7031970083,apartment,800.0,856.0,2,1.0,abilene,tx,32.4366,-99.79,True,True,False,no especifica,no especifica,False
+P-00114,7025925093,apartment,1341.0,805.0,2,1.5,frederick,md,39.4242,-77.4597,True,True,False,w/d in unit,no especifica,True
+P-00115,7031341399,apartment,881.0,1013.0,2,2.0,fayetteville,nc,35.0775,-78.9786,True,True,False,w/d hookups,no especifica,False
+P-00116,7051217017,apartment,1125.0,910.0,2,2.0,las vegas,nv,36.2403,-115.121,True,True,False,w/d in unit,no especifica,False
+P-00117,7027742314,apartment,675.0,584.0,1,1.0,wichita falls,tx,33.8712,-98.5127,True,True,False,laundry on site,carport,False
+P-00118,7042512367,apartment,975.0,1034.0,2,1.0,"quad cities, IA/IL",il,41.4906,-90.498,True,True,True,w/d in unit,attached garage,False
+P-00119,7023108400,townhouse,1499.0,1182.0,2,2.5,provo / orem,ut,40.3668,-111.785,True,True,False,w/d in unit,attached garage,True
+P-00120,7039492128,apartment,1336.0,1000.0,2,2.0,sarasota-bradenton,fl,27.2665,-82.5003,True,True,False,w/d in unit,no especifica,True
+P-00121,7038438390,apartment,574.0,813.0,2,1.0,toledo,oh,41.6226,-83.6247,True,True,False,laundry in bldg,off-street parking,False
+P-00122,7031214178,house,4800.0,1550.0,3,2.0,monterey bay,ca,36.6045,-121.849,False,False,True,w/d in unit,off-street parking,True
+P-00123,7040746471,apartment,409.0,1189.0,4,2.0,lafayette,la,30.2117,-92.0477,True,True,True,w/d in unit,off-street parking,False
+P-00124,7027143534,townhouse,1450.0,1400.0,3,1.5,lehigh valley,pa,40.7276,-75.3957,False,False,False,no especifica,no especifica,False
+P-00125,7048589399,apartment,650.0,1110.0,2,2.0,macon / warner robins,ga,33.0698,-83.2444,True,True,False,w/d hookups,no especifica,False
+P-00126,7034335821,house,2000.0,1258.0,3,2.0,palm springs,ca,33.8414,-116.535,True,True,True,w/d in unit,attached garage,True
+P-00127,7040878566,flat,709.0,814.0,2,1.0,tyler / east TX,tx,30.7028,-95.542,True,True,False,laundry on site,off-street parking,False
+P-00128,7047412316,apartment,1289.0,1008.0,3,2.0,fresno / madera,ca,36.7863,-119.829,True,True,False,w/d hookups,carport,True
+P-00129,7019845122,house,580.0,635.0,2,2.0,rochester,ny,43.286,-77.6843,False,False,False,no especifica,no especifica,False
+P-00130,7043896563,apartment,1512.0,1220.0,3,2.0,colorado springs,co,38.9189,-104.704,True,True,False,no especifica,no especifica,False
+P-00131,7047187314,apartment,1499.0,1227.0,2,2.0,jacksonville,fl,30.3311,-81.6621,False,False,False,w/d hookups,attached garage,False
+P-00132,7042081240,apartment,1206.0,850.0,2,1.0,minneapolis / st paul,mn,45.4682,-93.2266,True,True,False,laundry in bldg,detached garage,True
+P-00133,7048328108,apartment,1275.0,1023.0,2,2.0,raleigh / durham / CH,nc,35.801,-78.4854,True,True,False,w/d hookups,off-street parking,False
+P-00134,7049925501,duplex,550.0,750.0,2,1.0,central michigan,mi,43.4278,-84.5952,False,False,False,w/d hookups,off-street parking,False
+P-00135,7049806276,apartment,865.0,702.0,2,1.0,phoenix,az,33.5583,-112.203,True,True,False,w/d in unit,carport,False
+P-00136,7045357502,apartment,1025.0,600.0,1,1.0,northern michigan,mi,44.7164,-85.6325,True,True,False,w/d in unit,off-street parking,False
+P-00137,7033261461,apartment,399.0,1404.0,4,4.0,tri-cities,tn,36.3107,-82.381,False,False,False,no especifica,no especifica,False
+P-00138,7037943805,apartment,2811.0,1086.0,2,2.0,los angeles,ca,34.1897,-118.338,True,True,False,w/d in unit,detached garage,False
+P-00139,7048407041,apartment,805.0,710.0,1,1.0,richmond,va,37.3061,-77.3026,False,False,False,no especifica,no especifica,True
+P-00140,7046991792,apartment,645.0,825.0,2,1.5,lubbock,tx,33.5497,-101.919,True,True,False,w/d hookups,no especifica,False
+P-00141,7036284352,house,900.0,1100.0,4,0.0,peoria,il,40.6193,-89.5939,False,False,False,w/d in unit,no especifica,True
+P-00142,7050913478,apartment,1049.0,305.0,1,1.0,houston,tx,29.8323,-95.736,False,False,True,laundry on site,off-street parking,False
+P-00143,7039362404,apartment,975.0,713.0,1,1.0,san marcos,tx,29.8754,-97.9404,True,True,False,w/d in unit,no especifica,False
+P-00144,7049326135,apartment,900.0,1239.0,3,2.0,little rock,ar,34.8491,-92.4059,True,True,False,w/d in unit,no especifica,False
+P-00145,7043240212,apartment,1260.0,1355.0,3,2.0,lubbock,tx,33.5924,-101.937,True,True,False,w/d hookups,attached garage,False
+P-00146,7043089911,apartment,1445.0,1132.0,2,2.0,fredericksburg,va,38.2634,-77.5366,True,True,False,w/d in unit,no especifica,False
+P-00147,7037444191,house,1150.0,1320.0,3,2.0,pensacola,fl,30.6362,-86.95,False,False,False,w/d hookups,attached garage,False
+P-00148,7034058160,apartment,1045.0,920.0,2,1.0,east idaho,id,43.5518,-111.892,True,True,False,w/d in unit,carport,False
+P-00149,7049143582,apartment,1390.0,1200.0,3,2.0,louisville,ky,38.2369,-85.6461,True,True,False,no especifica,no especifica,False
+P-00150,7049054551,apartment,800.0,675.0,1,1.0,albuquerque,nm,35.14,-106.551,True,True,False,laundry on site,no especifica,True
+P-00151,7048311527,house,995.0,1600.0,4,1.0,hattiesburg,ms,31.7238,-89.1308,False,False,False,w/d hookups,off-street parking,False
+P-00152,7026848162,apartment,560.0,700.0,1,1.0,lawton,ok,34.6234,-98.4618,True,True,False,laundry on site,off-street parking,False
+P-00153,7037882417,apartment,960.0,900.0,2,1.0,daytona beach,fl,29.2271,-81.0372,True,True,False,laundry on site,off-street parking,False
+P-00154,7047385185,apartment,519.0,660.0,2,1.0,toledo,oh,41.6823,-83.6187,True,True,False,laundry on site,off-street parking,False
+P-00155,7044763209,apartment,600.0,725.0,1,1.0,little rock,ar,34.7674,-92.3958,True,True,False,laundry on site,no especifica,False
+P-00156,7041305773,apartment,799.0,778.0,1,1.5,lubbock,tx,33.5924,-101.937,True,True,False,laundry on site,no especifica,False
+P-00157,7050726893,apartment,950.0,600.0,1,1.0,greensboro,nc,36.0318,-79.4889,True,True,False,laundry on site,off-street parking,False
+P-00158,7037161323,apartment,1164.0,783.0,1,1.0,okaloosa / walton,fl,30.3659,-86.2458,True,True,False,w/d hookups,no especifica,False
+P-00159,7034701416,apartment,1800.0,1290.0,2,1.0,lakeland,fl,25.7672,-80.2059,True,True,True,w/d in unit,attached garage,False
+P-00160,7037691630,apartment,1059.0,669.0,1,1.0,daytona beach,fl,29.1372,-81.0241,True,True,False,w/d in unit,no especifica,False
+P-00161,7046857474,apartment,1772.0,740.0,1,1.0,san diego,ca,33.1928,-117.28,False,False,False,no especifica,no especifica,True
+P-00162,7047610562,townhouse,1359.0,1444.0,2,2.5,lancaster,pa,40.0178,-76.5389,True,True,False,w/d hookups,attached garage,False
+P-00163,7050625866,condo,800.0,600.0,1,1.0,minneapolis / st paul,mn,44.9673,-93.2828,True,True,True,laundry in bldg,attached garage,False
+P-00164,7049884221,apartment,665.0,475.0,0,1.0,san antonio,tx,29.5244,-98.5801,True,True,False,w/d hookups,no especifica,True
+P-00165,7014724385,apartment,2250.0,1008.0,2,2.0,wichita falls,tx,33.9519,-98.5145,True,True,True,w/d in unit,carport,False
+P-00166,7028183727,townhouse,1167.0,934.0,2,1.0,western massachusetts,ma,42.1293,-72.7308,True,False,False,w/d hookups,off-street parking,False
+P-00167,7045225719,house,1825.0,1640.0,3,1.0,bloomington,in,39.1401,-86.5083,True,True,False,w/d in unit,off-street parking,True
+P-00168,7019638543,apartment,1321.0,1150.0,2,2.0,ann arbor,mi,42.2492,-83.7712,False,False,False,no especifica,no especifica,False
+P-00169,7049062341,apartment,640.0,990.0,2,1.0,omaha / council bluffs,ia,41.5469,-96.1504,True,True,False,w/d in unit,off-street parking,True
+P-00170,7048612860,apartment,1965.0,947.0,2,1.0,denver,co,39.7022,-104.935,True,True,False,w/d in unit,detached garage,True
+P-00171,7040494253,apartment,500.0,780.0,2,2.0,harrisburg,pa,40.2618,-76.8831,True,True,False,no especifica,no especifica,False
+P-00172,7049359963,apartment,1478.0,991.0,2,1.0,portland,or,45.3459,-122.592,True,True,False,w/d in unit,carport,False
+P-00173,7040253461,apartment,880.0,858.0,2,1.0,grand rapids,mi,43.0427,-85.6019,True,True,False,laundry on site,carport,False
+P-00174,7033627965,apartment,2195.0,756.0,1,1.0,north jersey,nj,40.8098,-74.2091,False,True,False,w/d in unit,attached garage,False
+P-00175,7048671190,house,950.0,1636.0,4,2.0,"quad cities, IA/IL",il,41.4906,-90.498,True,True,False,no especifica,detached garage,False
+P-00176,7042402569,house,1800.0,2300.0,2,1.0,sarasota-bradenton,fl,nan,nan,False,False,True,w/d hookups,attached garage,False
+P-00177,7025170155,apartment,795.0,837.0,2,1.5,springfield,mo,37.16,-93.2805,True,True,False,w/d hookups,off-street parking,False
+P-00178,7049261307,apartment,1058.0,744.0,1,1.0,"st louis, MO",il,38.6491,-90.5358,True,True,False,w/d in unit,no especifica,True
+P-00179,7028365033,apartment,1285.0,714.0,1,1.0,salt lake city,ut,40.573,-111.885,True,True,False,w/d in unit,carport,False
+P-00180,7014469378,house,1400.0,1225.0,3,2.0,fredericksburg,va,37.8984,-77.7966,False,False,False,w/d in unit,off-street parking,False
+P-00181,7041443896,apartment,985.0,1365.0,3,2.0,hattiesburg,ms,31.3036,-89.376,True,True,False,w/d hookups,street parking,False
+P-00182,7025117720,apartment,1445.0,745.0,1,1.0,south jersey,nj,39.8973,-74.9446,True,True,False,w/d in unit,off-street parking,False
+P-00183,7039629933,apartment,699.0,950.0,2,1.5,college station,tx,30.6051,-96.3115,True,True,False,w/d hookups,carport,True
+P-00184,7048625000,house,1995.0,2245.0,4,3.0,des moines,ia,41.6294,-93.7717,True,True,False,w/d in unit,attached garage,False
+P-00185,7013457109,townhouse,1295.0,1250.0,2,1.0,hartford,ct,41.7583,-72.7404,True,True,False,laundry on site,off-street parking,False
+P-00186,7046329873,apartment,1800.0,748.0,1,1.0,jersey shore,nj,40.2507,-74.0486,True,True,False,w/d in unit,street parking,False
+P-00187,7043335623,apartment,825.0,810.0,2,2.0,san marcos,tx,29.8754,-97.9404,True,True,False,no especifica,no especifica,False
+P-00188,7025236493,apartment,675.0,792.0,2,1.0,jacksonville,nc,34.7375,-77.4628,True,True,False,laundry on site,off-street parking,False
+P-00189,7031085316,apartment,600.0,1200.0,3,1.0,southwest michigan,mi,42.1122,-86.4538,True,True,False,no especifica,off-street parking,False
+P-00190,7048475543,apartment,1175.0,966.0,2,2.0,kennewick-pasco-richland,wa,46.2124,-119.225,True,True,False,w/d in unit,no especifica,False
+P-00191,7045747494,apartment,1180.0,695.0,1,1.0,pittsburgh,pa,40.4538,-79.9356,True,True,False,laundry in bldg,attached garage,False
+P-00192,7043014959,apartment,695.0,950.0,2,2.0,sierra vista,az,31.4216,-109.559,False,False,True,laundry on site,off-street parking,True
+P-00193,7031511048,apartment,1499.0,1116.0,2,2.0,salt lake city,ut,40.5059,-111.895,False,True,False,w/d in unit,no especifica,False
+P-00194,7022475431,apartment,589.0,600.0,1,1.0,southern illinois,il,37.72,-89.2158,True,True,False,laundry on site,off-street parking,False
+P-00195,7036743974,apartment,750.0,685.0,1,1.0,columbia,sc,33.9506,-80.9171,False,False,False,no especifica,no especifica,False
+P-00196,7049571003,apartment,510.0,770.0,2,1.0,fort wayne,in,41.0699,-85.0117,True,True,False,no especifica,no especifica,False
+P-00197,7027977006,apartment,889.0,908.0,2,2.0,lakeland,fl,28.1097,-81.9696,True,True,False,w/d in unit,no especifica,False
+P-00198,7026865829,apartment,1215.0,728.0,1,1.0,corvallis/albany,or,44.6447,-123.043,True,True,False,w/d hookups,off-street parking,False
+P-00199,7050944641,apartment,1405.0,891.0,2,1.0,portland,or,45.4405,-122.823,True,True,False,w/d in unit,carport,False
+P-00200,7035909086,apartment,736.0,900.0,2,1.0,valdosta,ga,30.8574,-83.2676,True,True,False,no especifica,no especifica,False
+P-00201,7043480681,apartment,550.0,700.0,2,1.0,indianapolis,in,39.7886,-85.9779,False,False,False,laundry on site,off-street parking,False
+P-00202,7049325308,apartment,1350.0,1000.0,2,1.0,sacramento,ca,38.5995,-121.403,True,True,False,laundry on site,off-street parking,False
+P-00203,7049003431,house,1045.0,1170.0,3,2.0,el paso,tx,31.7933,-106.287,True,False,False,w/d hookups,attached garage,True
+P-00204,7043905325,apartment,680.0,800.0,2,1.0,erie,pa,42.0671,-80.0896,False,False,False,laundry in bldg,off-street parking,False
+P-00205,7019904562,apartment,1300.0,857.0,2,1.0,rochester,ny,43.064,-77.6939,True,True,False,w/d in unit,detached garage,False
+P-00206,7050105133,apartment,1250.0,300.0,0,1.0,hawaii,hi,21.2766,-157.822,False,False,True,laundry in bldg,no parking,False
+P-00207,7038255116,house,630.0,750.0,2,1.0,jackson,mi,42.2545,-84.3875,False,True,False,no especifica,no especifica,False
+P-00208,7026780301,apartment,550.0,717.0,1,1.0,brownsville,tx,26.1734,-97.6783,True,True,False,laundry on site,carport,False
+P-00209,7044769655,apartment,965.0,720.0,1,1.0,lincoln,ne,40.7568,-96.6523,True,True,False,w/d in unit,no especifica,True
+P-00210,7037130509,apartment,1345.0,885.0,2,1.0,stockton,ca,38.1102,-121.279,True,True,False,laundry in bldg,carport,False
+P-00211,7040913696,apartment,1320.0,932.0,2,2.0,bakersfield,ca,35.3104,-119.091,False,False,False,w/d in unit,no especifica,True
+P-00212,7040186359,apartment,1349.0,1096.0,2,2.0,panama city,fl,30.1904,-85.7904,True,True,True,w/d in unit,off-street parking,True
+P-00213,7041573033,apartment,615.0,522.0,1,1.0,el paso,tx,31.8552,-106.435,True,True,False,laundry on site,no especifica,False
+P-00214,7014687572,apartment,909.0,847.0,2,2.0,toledo,oh,41.6492,-83.6706,True,True,False,w/d in unit,off-street parking,False
+P-00215,7032431134,apartment,725.0,738.0,1,1.0,tucson,az,32.2181,-110.825,True,True,False,laundry on site,carport,False
+P-00216,7048480037,apartment,689.0,505.0,1,1.0,jacksonville,fl,30.3704,-81.5864,True,True,False,laundry on site,off-street parking,True
+P-00217,7050752090,townhouse,1655.0,1693.0,3,1.5,rochester,mn,44.0032,-92.4835,True,True,False,no especifica,no especifica,True
+P-00218,7042105200,apartment,1092.0,825.0,2,1.0,charlottesville,va,38.0625,-78.4966,True,True,False,laundry on site,off-street parking,False
+P-00219,7039058605,apartment,809.0,900.0,2,1.0,bowling green,ky,36.9917,-86.4232,True,True,False,laundry on site,off-street parking,False
+P-00220,7046953232,apartment,1800.0,950.0,2,2.0,philadelphia,pa,40.0121,-75.2736,False,False,False,no especifica,no especifica,False
+P-00221,7044640979,apartment,932.0,893.0,2,1.0,baltimore,md,39.2966,-76.4492,True,True,False,laundry in bldg,off-street parking,False
+P-00222,7045161702,apartment,704.0,1040.0,2,2.0,tulsa,ok,36.0672,-95.9604,True,True,False,no especifica,no especifica,False
+P-00223,7047429619,apartment,895.0,550.0,0,1.0,cincinnati,oh,39.104,-84.5158,True,True,False,laundry in bldg,detached garage,False
+P-00224,7037981092,apartment,1188.0,966.0,2,2.0,kennewick-pasco-richland,wa,46.2109,-119.168,True,True,False,w/d in unit,no especifica,False
+P-00225,7035166053,apartment,970.0,960.0,2,1.0,jackson,mi,42.0775,-83.6901,True,True,False,laundry in bldg,no especifica,False
+P-00226,7044848593,apartment,1680.0,1005.0,2,2.0,flagstaff / sedona,az,35.3876,-111.385,True,True,False,w/d in unit,carport,False
+P-00227,7050999874,apartment,820.0,811.0,1,1.0,las vegas,nv,36.1795,-115.063,True,True,False,w/d in unit,carport,False
+P-00228,7045183546,apartment,1245.0,815.0,1,1.0,austin,tx,30.1845,-97.8514,True,True,False,w/d in unit,carport,False
+P-00229,7048106652,house,1050.0,1800.0,3,1.5,eastern panhandle,wv,39.4625,-77.9656,True,True,False,laundry in bldg,off-street parking,False
+P-00230,7023751150,apartment,1709.0,1259.0,2,2.0,heartland florida,fl,26.1529,-81.7417,True,True,False,w/d in unit,no especifica,False
+P-00231,7049347538,apartment,1436.0,776.0,2,1.0,seattle-tacoma,wa,47.3904,-122.234,False,False,False,no especifica,no especifica,False
+P-00232,7029762511,apartment,2110.0,1558.0,3,2.0,western maryland,md,39.0935,-76.8606,True,True,False,w/d in unit,attached garage,False
+P-00233,7047483545,apartment,750.0,1300.0,3,1.0,oklahoma city,ok,35.4057,-97.5181,False,False,False,laundry on site,no especifica,True
+P-00234,7047073269,house,3500.0,2500.0,3,3.0,boulder,co,40.09,-105.336,False,False,False,w/d in unit,attached garage,False
+P-00235,7037779139,apartment,899.0,790.0,1,1.0,western massachusetts,ma,42.0966,-72.5818,True,False,False,laundry on site,no especifica,False
+P-00236,7048906003,apartment,1250.0,350.0,1,1.0,boulder,co,40.0354,-105.263,False,False,False,laundry on site,street parking,False
+P-00237,7038351821,apartment,919.0,1000.0,2,1.5,huntsville / decatur,al,34.7269,-86.5673,True,True,False,w/d in unit,off-street parking,False
+P-00238,7051011641,apartment,835.0,665.0,1,1.0,las vegas,nv,36.1705,-115.218,True,True,False,laundry on site,no especifica,False
+P-00239,7037691268,apartment,669.0,660.0,1,1.0,bowling green,ky,36.9918,-86.4234,True,True,False,laundry on site,off-street parking,False
+P-00240,7045408088,apartment,1380.0,1125.0,2,2.0,milwaukee,wi,43.1622,-88.0448,True,True,False,w/d hookups,attached garage,True
+P-00241,7049953399,apartment,2242.0,762.0,1,1.0,san diego,ca,32.7783,-117.133,True,True,False,w/d in unit,carport,False
+P-00242,7039657544,apartment,615.0,522.0,1,1.0,el paso,tx,31.8552,-106.435,True,True,False,laundry on site,no especifica,True
+P-00243,7032907517,apartment,835.0,960.0,2,2.0,fayetteville,ar,36.22,94.1248,True,True,False,no especifica,no especifica,False
+P-00244,7046917933,apartment,975.0,1100.0,2,1.0,appleton-oshkosh-FDL,wi,44.2003,-88.4507,True,False,False,w/d in unit,off-street parking,False
+P-00245,7032180778,apartment,910.0,876.0,2,1.0,las cruces,nm,32.3244,-106.668,True,True,False,w/d in unit,no especifica,False
+P-00246,7036382806,apartment,675.0,750.0,1,1.0,lexington,ky,38.0243,-84.4566,True,True,False,no especifica,off-street parking,True
+P-00247,7035637798,house,3700.0,2100.0,4,2.5,ventura county,ca,34.2283,-118.835,False,True,False,w/d in unit,attached garage,True
+P-00248,7036482635,apartment,1170.0,1225.0,3,2.0,tyler / east TX,tx,32.2947,-95.2788,True,True,False,w/d hookups,off-street parking,False
+P-00249,7035583347,duplex,850.0,969.0,2,1.0,texoma,ok,33.745,-96.5496,False,False,False,w/d hookups,off-street parking,False
+P-00250,7050929773,apartment,880.0,812.0,2,1.5,albuquerque,nm,35.1506,-106.569,False,False,False,laundry on site,street parking,False
+P-00251,7047425668,apartment,725.0,1300.0,3,2.0,lexington,ky,37.7288,-84.3214,False,False,False,w/d hookups,off-street parking,False
+P-00252,7049726617,apartment,2575.0,1110.0,2,2.0,orange county,ca,33.7368,-117.785,True,True,False,w/d in unit,detached garage,False
+P-00253,7049836441,apartment,1670.0,750.0,1,1.0,orange county,ca,33.8405,-117.878,True,True,False,laundry on site,carport,False
+P-00254,7039582586,apartment,665.0,925.0,2,2.0,topeka,ks,39.0137,-95.7269,True,True,False,laundry on site,carport,False
+P-00255,7044655857,apartment,2300.0,1192.0,2,2.0,jersey shore,nj,40.2507,-74.0486,True,True,False,w/d in unit,street parking,False
+P-00256,7048999109,apartment,855.0,960.0,2,2.0,fayetteville,ar,36.22,94.1248,True,True,False,no especifica,no especifica,True
+P-00257,7050107246,apartment,1895.0,700.0,1,1.0,SF bay area,ca,37.7024,-122.124,False,False,False,laundry in bldg,carport,True
+P-00258,7044732257,apartment,1050.0,887.0,1,1.0,st george,ut,37.0831,-113.558,True,True,False,no especifica,off-street parking,False
+P-00259,7037653630,apartment,997.0,800.0,2,1.0,buffalo,ny,42.9809,-78.8786,True,False,False,laundry on site,off-street parking,False
+P-00260,7038280193,apartment,730.0,1100.0,2,2.0,macon / warner robins,ga,32.8926,-83.7455,True,True,False,w/d hookups,off-street parking,False
+P-00261,7020887015,house,950.0,1375.0,3,2.0,fort smith,ar,35.4541,-94.3347,False,False,False,w/d hookups,attached garage,False
+P-00262,7049703061,apartment,1505.0,850.0,2,2.0,orange county,ca,33.5734,-117.185,True,True,False,w/d in unit,carport,False
+P-00263,7043969728,apartment,1560.0,1260.0,3,2.0,kennewick-pasco-richland,wa,46.2522,-119.288,True,True,False,w/d in unit,attached garage,True
+P-00264,7037926198,apartment,750.0,675.0,1,1.0,madison,wi,43.0356,-89.4526,False,False,False,laundry on site,off-street parking,True
+P-00265,7042070037,apartment,747.0,537.0,1,1.0,fort wayne,in,41.0719,-85.2352,True,True,False,w/d in unit,off-street parking,True
+P-00266,7037886592,apartment,795.0,600.0,1,1.0,anchorage / mat-su,ak,61.1661,-149.96,False,False,False,laundry in bldg,off-street parking,False
+P-00267,7044846640,apartment,1109.0,590.0,1,1.0,ann arbor,mi,42.268,-83.7714,True,True,False,laundry in bldg,off-street parking,False
+P-00268,7051103535,apartment,1276.0,880.0,2,1.5,baltimore,md,39.4095,-76.6158,True,True,False,laundry on site,carport,False
+P-00269,7043554390,apartment,730.0,750.0,1,1.0,beaumont / port arthur,tx,30.1175,-94.1903,False,False,False,no especifica,no especifica,True
+P-00270,7049249702,apartment,660.0,650.0,1,1.0,fayetteville,nc,35.0381,-78.9587,True,True,True,no laundry on site,off-street parking,False
+P-00271,7035961498,apartment,1159.0,1146.0,2,2.0,daytona beach,fl,29.1994,-81.0376,True,True,False,w/d in unit,off-street parking,False
+P-00272,7048968968,house,705.0,1284.0,3,2.0,charleston,sc,32.694,-80.09,False,True,False,no especifica,attached garage,False
+P-00273,7048379531,apartment,1399.0,600.0,1,1.0,saginaw-midland-baycity,mi,43.3869,-84.0926,True,True,False,laundry in bldg,no especifica,False
+P-00274,7049275697,apartment,655.0,684.0,1,1.0,killeen / temple / ft hood,tx,31.1172,-97.6651,False,False,False,no especifica,no especifica,False
+P-00275,7046982629,apartment,705.0,900.0,2,1.5,memphis,tn,35.1954,-89.9097,True,True,False,w/d in unit,off-street parking,False
+P-00276,7039355724,house,600.0,850.0,2,1.0,las cruces,nm,nan,nan,False,False,False,no especifica,carport,False
+P-00277,7029106189,apartment,1109.0,1277.0,2,2.0,jacksonville,nc,34.799,-77.4315,True,True,False,w/d in unit,street parking,False
+P-00278,7040301268,apartment,1620.0,964.0,3,1.5,modesto,ca,37.5239,-120.852,True,True,False,laundry on site,carport,False
+P-00279,7041567638,apartment,613.0,450.0,0,1.0,lawrence,ks,38.9704,-95.2769,True,True,False,laundry on site,off-street parking,True
+P-00280,7043883083,apartment,950.0,1004.0,2,1.0,dallas / fort worth,tx,32.7062,-97.4333,True,True,False,w/d hookups,carport,False
+P-00281,7033534731,manufactured,1099.0,1680.0,3,2.0,southwest michigan,mi,41.7083,-86.0617,True,True,False,w/d in unit,off-street parking,False
+P-00282,7041242611,townhouse,857.0,930.0,2,1.5,altoona-johnstown,pa,40.5225,-78.3729,True,True,False,w/d in unit,off-street parking,False
+P-00283,7050044528,apartment,2199.0,773.0,1,1.0,SF bay area,ca,37.9153,-122.049,True,True,False,w/d in unit,carport,False
+P-00284,7050688743,apartment,1300.0,1357.0,3,2.0,pittsburgh,pa,40.3312,-79.9394,False,False,False,laundry in bldg,off-street parking,False
+P-00285,7048267783,apartment,1299.0,1295.0,2,2.0,charlotte,nc,34.9754,-80.9747,True,True,False,w/d in unit,no especifica,False
+P-00286,7051105211,apartment,1250.0,1031.0,2,2.0,richmond,va,37.5458,-77.4424,True,True,False,no especifica,no especifica,False
+P-00287,7031437647,apartment,1310.0,875.0,2,1.0,gold country,ca,38.9829,-121.094,True,True,False,laundry on site,no parking,True
+P-00288,7045254663,apartment,999.0,1400.0,3,2.0,augusta,ga,33.5004,-82.0648,True,True,False,w/d hookups,no especifica,False
+P-00289,7049905921,apartment,1275.0,1118.0,2,2.0,raleigh / durham / CH,nc,35.8741,-78.6809,True,True,False,w/d in unit,no especifica,False
+P-00290,7040237777,condo,1300.0,750.0,1,1.0,daytona beach,fl,29.3536,-81.0689,False,False,True,w/d in unit,off-street parking,False
+P-00291,7034763276,apartment,1005.0,802.0,1,1.0,raleigh / durham / CH,nc,35.6765,-78.5837,False,False,False,no especifica,no especifica,False
+P-00292,7037717413,apartment,779.0,950.0,2,2.0,lexington,ky,37.9704,-84.4721,True,True,False,w/d hookups,no especifica,False
+P-00293,7049217282,apartment,1487.0,987.0,2,2.0,odessa / midland,tx,31.9076,-102.284,True,True,False,w/d in unit,carport,False
+P-00294,7047055150,apartment,910.0,850.0,1,1.0,greensboro,nc,36.0668,-79.294,True,True,False,w/d hookups,off-street parking,True
+P-00295,7040886008,apartment,540.0,1000.0,2,1.0,charlottesville,va,37.2185,-80.4538,False,False,False,laundry in bldg,off-street parking,False
+P-00296,7050959896,apartment,1495.0,700.0,1,1.0,portland,or,45.456,-122.8,False,True,False,w/d in unit,carport,False
+P-00297,7032998088,apartment,743.0,755.0,1,1.0,grand forks,nd,47.8934,-97.077,True,True,False,no especifica,no especifica,False
+P-00298,7044381495,duplex,650.0,1050.0,2,2.0,fort smith,ar,35.1167,-95.088,False,False,False,w/d hookups,attached garage,True
+P-00299,7050050626,apartment,1265.0,959.0,2,2.0,phoenix,az,33.3917,-111.925,True,True,False,w/d in unit,carport,False
+P-00300,7050091281,apartment,1500.0,700.0,1,1.0,los angeles,ca,34.0628,-118.277,False,False,False,laundry on site,carport,False
+P-00301,7050996952,townhouse,1020.0,870.0,1,1.5,norfolk / hampton roads,va,36.8828,-76.3757,True,True,False,w/d hookups,no especifica,False
+P-00302,7049820347,apartment,490.0,270.0,0,1.0,topeka,ks,39.0119,-95.7151,False,False,False,no especifica,no especifica,True
+P-00303,7020906823,apartment,1190.0,643.0,1,1.0,okaloosa / walton,fl,30.3659,-86.2458,True,True,False,w/d hookups,no especifica,False
+P-00304,7049023245,apartment,1105.0,700.0,1,1.0,odessa / midland,tx,31.8782,-102.384,True,True,False,laundry on site,no especifica,False
+P-00305,7025195846,apartment,1225.0,1044.0,2,2.0,tyler / east TX,tx,31.7346,-95.5332,True,True,False,w/d hookups,no especifica,False
+P-00306,7048990595,apartment,735.0,1005.0,2,1.5,kokomo,in,40.4509,-86.1352,True,True,False,w/d hookups,carport,False
+P-00307,7034993080,house,675.0,768.0,2,1.0,lafayette / west lafayette,in,40.4235,-86.8746,False,False,False,w/d hookups,detached garage,False
+P-00308,7048528910,apartment,724.0,600.0,2,1.0,tucson,az,32.1997,-110.826,False,False,False,no especifica,no especifica,False
+P-00309,7039680955,apartment,2725.0,861.0,2,2.0,western massachusetts,ma,42.4153,-72.5305,True,True,False,w/d in unit,street parking,False
+P-00310,7050082518,house,1395.0,1500.0,2,1.0,nashville,tn,36.1362,-86.7932,False,False,True,w/d hookups,off-street parking,False
+P-00311,7032088447,apartment,1060.0,547.0,1,1.0,ann arbor,mi,42.2622,-83.7797,True,True,False,w/d in unit,off-street parking,False
+P-00312,7044631444,apartment,767.0,499.0,0,1.0,memphis,tn,35.1477,-90.0517,True,True,False,laundry on site,street parking,False
+P-00313,7051188680,apartment,2450.0,831.0,1,1.0,seattle-tacoma,wa,47.5846,-122.3,True,True,False,w/d in unit,attached garage,False
+P-00314,7039994946,apartment,1050.0,1055.0,3,2.0,mcallen / edinburg,tx,26.2792,-98.1832,True,True,False,w/d in unit,carport,False
+P-00315,7037796226,apartment,675.0,1200.0,2,1.0,cumberland valley,md,39.8195,-77.9073,False,False,False,laundry on site,off-street parking,True
+P-00316,7045476253,apartment,1455.0,1089.0,2,2.0,salt lake city,ut,40.4723,-111.914,True,True,False,w/d in unit,carport,True
+P-00317,7024130364,apartment,700.0,1000.0,2,1.0,decatur,il,nan,nan,True,True,True,w/d hookups,attached garage,False
+P-00318,7050769870,apartment,730.0,474.0,1,1.0,houston,tx,29.6582,-95.5828,True,True,False,laundry on site,carport,True
+P-00319,7039436356,apartment,870.0,720.0,1,2.0,corvallis/albany,or,44.626,-123.057,True,True,False,laundry in bldg,off-street parking,False
+P-00320,7027455148,apartment,521.0,595.0,1,1.0,albany,ga,31.5789,-84.2118,True,True,False,laundry on site,off-street parking,False
+P-00321,7041031017,apartment,1875.0,850.0,3,1.0,seattle-tacoma,wa,47.6584,-122.32,False,False,False,laundry on site,off-street parking,False
+P-00322,7045775964,apartment,1199.0,1100.0,2,2.0,ft myers / SW florida,fl,26.5421,-81.9006,True,True,False,w/d hookups,off-street parking,False
+P-00323,7037062275,apartment,1225.0,1044.0,2,2.0,tyler / east TX,tx,31.7346,-95.5332,True,True,False,w/d hookups,no especifica,False
+P-00324,7047478662,apartment,815.0,680.0,1,1.0,las vegas,nv,36.1463,-115.181,True,True,False,w/d in unit,carport,False
+P-00325,7047034814,apartment,3999.0,1515.0,3,2.0,ventura county,ca,34.1825,-119.228,True,True,False,w/d in unit,attached garage,False
+P-00326,7051069439,apartment,700.0,800.0,1,1.0,louisville,ky,38.311,-85.7645,False,False,False,laundry on site,off-street parking,False
+P-00327,7026989216,apartment,840.0,1248.0,3,2.0,north mississippi,ms,32.3932,-90.163,False,False,False,w/d hookups,off-street parking,True
+P-00328,7040262844,apartment,925.0,1460.0,2,2.0,sioux falls / SE SD,sd,43.5179,-96.7924,True,True,False,w/d in unit,detached garage,False
+P-00329,7040945430,apartment,992.0,756.0,1,1.0,delaware,de,39.8211,-75.4599,True,True,False,laundry on site,off-street parking,True
+P-00330,7028173835,apartment,825.0,800.0,2,1.0,janesville,wi,42.7797,-89.3087,True,True,False,laundry on site,off-street parking,False
+P-00331,7028219792,apartment,681.0,576.0,1,1.0,albany,ga,31.5686,-84.0889,True,True,False,w/d hookups,off-street parking,True
+P-00332,7049124777,apartment,600.0,480.0,0,1.0,"kansas city, MO",ks,39.2133,-94.5743,True,True,False,laundry on site,street parking,False
+P-00333,7050779876,apartment,1725.0,1343.0,3,2.0,houston,tx,30.3318,-95.487,True,True,False,w/d in unit,no especifica,False
+P-00334,7038007936,apartment,980.0,1250.0,2,2.0,abilene,tx,32.432,-99.7724,True,True,False,w/d hookups,off-street parking,False
+P-00335,7046720152,apartment,1025.0,1228.0,3,2.0,augusta,ga,33.5059,-81.6951,True,True,False,w/d hookups,off-street parking,False
+P-00336,7031348260,apartment,985.0,1365.0,2,2.0,jackson,ms,32.4096,-90.1063,True,True,False,w/d hookups,no especifica,False
+P-00337,7049060097,townhouse,1000.0,1136.0,3,1.5,east idaho,id,43.5178,-111.963,False,False,False,w/d hookups,attached garage,False
+P-00338,7040633209,apartment,750.0,600.0,1,1.0,lansing,mi,42.7381,-84.4894,False,False,False,laundry in bldg,off-street parking,False
+P-00339,7047060059,apartment,710.0,640.0,1,1.0,richmond,va,37.5122,-77.4887,True,True,False,w/d in unit,off-street parking,False
+P-00340,7029750727,apartment,1089.0,1128.0,2,0.0,mobile,al,30.6474,-88.2292,True,True,False,no especifica,no especifica,True
+P-00341,7031270434,apartment,520.0,600.0,2,1.0,corpus christi,tx,27.7941,-97.403,False,False,False,no especifica,no especifica,False
+P-00342,7034963492,flat,350.0,500.0,1,1.0,santa fe / taos,nm,35.8217,-106.192,False,False,True,laundry on site,street parking,False
+P-00343,7049338087,apartment,4850.0,1200.0,3,2.0,new york city,ny,40.6711,-73.9587,True,False,False,w/d in unit,no especifica,False
+P-00344,7043902476,apartment,1065.0,850.0,2,1.0,eugene,or,44.1005,-123.133,True,True,False,laundry on site,off-street parking,False
+P-00345,7051142093,apartment,749.0,878.0,2,1.0,oklahoma city,ok,35.6166,-97.5495,True,True,False,w/d in unit,no especifica,False
+P-00346,7051116157,apartment,1172.0,1460.0,4,2.0,indianapolis,in,39.7115,-86.365,True,True,False,w/d hookups,off-street parking,False
+P-00347,7045793439,apartment,899.0,1120.0,2,2.0,lincoln,ne,40.7371,-96.5957,True,True,False,w/d in unit,off-street parking,False
+P-00348,7034040234,apartment,795.0,675.0,2,2.0,yuma,az,32.7015,-114.642,True,True,False,laundry on site,carport,False
+P-00349,7050135114,apartment,850.0,1150.0,3,1.0,dayton / springfield,oh,40.4181,-80.0526,True,True,True,no especifica,no especifica,True
+P-00350,7031420868,apartment,1382.0,568.0,1,1.0,southern maryland,md,38.2608,-76.4725,True,True,False,laundry on site,no especifica,True
+P-00351,7048923812,apartment,850.0,850.0,2,1.0,holland,mi,42.7851,-86.0599,False,False,False,laundry in bldg,carport,False
+P-00352,7048718097,apartment,1785.0,1094.0,2,2.0,central NJ,nj,40.5176,-74.2754,True,True,False,w/d in unit,off-street parking,False
+P-00353,7046249205,apartment,1650.0,850.0,1,1.0,chicago,il,41.9569,-87.6514,True,False,False,w/d in unit,detached garage,False
+P-00354,7047589700,apartment,600.0,615.0,1,1.0,tucson,az,32.2352,-110.808,True,True,False,laundry on site,carport,False
+P-00355,7040035338,apartment,830.0,695.0,1,1.0,wilmington,nc,34.2662,-77.8301,True,True,False,w/d in unit,off-street parking,False
+P-00356,7029679543,apartment,1077.0,956.0,2,1.0,beaumont / port arthur,tx,30.14,-94.1604,True,True,False,laundry on site,off-street parking,False
+P-00357,7030832764,house,1650.0,3300.0,3,3.0,binghamton,ny,42.146,-76.088,False,False,False,w/d hookups,attached garage,True
+P-00358,7039493841,apartment,539.0,1064.0,4,2.0,boise,id,43.6068,-116.214,False,False,True,laundry on site,off-street parking,True
+P-00359,7046116020,townhouse,1149.0,1578.0,3,3.0,san antonio,tx,29.5189,-98.6006,True,True,False,w/d hookups,no especifica,False
+P-00360,7029992375,apartment,580.0,800.0,1,1.0,chautauqua,ny,42.0974,-79.2224,False,False,False,w/d hookups,no especifica,False
+P-00361,7034336468,apartment,1305.0,862.0,2,0.0,visalia-tulare,ca,36.3008,-119.344,True,True,False,no especifica,carport,False
+P-00362,7040100405,house,950.0,1568.0,3,2.0,appleton-oshkosh-FDL,wi,44.2112,-88.4175,True,True,False,w/d hookups,detached garage,True
+P-00363,7050396935,apartment,699.0,704.0,1,1.0,lexington,ky,37.9704,-84.4721,True,True,False,w/d hookups,no especifica,False
+P-00364,7014347012,apartment,635.0,607.0,1,1.0,waterloo / cedar falls,ia,42.5368,-92.4747,True,True,False,w/d in unit,off-street parking,False
+P-00365,7035369181,manufactured,800.0,1216.0,3,2.0,wichita,ks,37.7719,-97.3175,False,False,False,w/d hookups,off-street parking,False
+P-00366,7040889860,apartment,1290.0,1160.0,3,2.0,space coast,fl,27.9973,-80.6871,True,True,False,w/d in unit,no especifica,False
+P-00367,7033966954,apartment,1370.0,750.0,1,1.0,reading,pa,40.1991,-75.5218,True,False,False,w/d in unit,street parking,False
+P-00368,7049199494,apartment,865.0,850.0,2,0.0,charlotte,nc,35.232,-81.1805,True,True,False,laundry in bldg,off-street parking,False
+P-00369,7048417523,apartment,950.0,634.0,1,1.0,houston,tx,29.7364,-95.6217,True,True,False,w/d in unit,no especifica,False
+P-00370,7050826757,apartment,2249.0,2225.0,3,2.5,detroit metro,mi,42.4602,-83.2672,True,True,False,no especifica,no especifica,True
+P-00371,7047421845,apartment,675.0,650.0,2,1.0,cleveland,oh,41.5237,-81.5861,False,False,False,laundry in bldg,off-street parking,False
+P-00372,7050795760,apartment,2025.0,1006.0,2,2.0,new hampshire,nh,42.9952,-71.4665,True,True,False,w/d in unit,off-street parking,False
+P-00373,7035277135,apartment,1255.0,1385.0,3,2.0,winston-salem,nc,36.0936,-80.364,True,True,False,w/d hookups,no especifica,False
+P-00374,7027431713,apartment,1075.0,725.0,1,1.0,albany,ny,42.6844,-73.7338,True,True,False,laundry in bldg,off-street parking,True
+P-00375,7028300623,apartment,1694.0,1107.0,2,2.0,odessa / midland,tx,31.9076,-102.283,True,True,False,w/d in unit,carport,True
+P-00376,7036492786,apartment,2099.0,1332.0,3,2.0,okaloosa / walton,fl,30.3659,-86.2458,True,True,False,w/d hookups,no especifica,False
+P-00377,7045484546,apartment,1653.0,1156.0,2,2.0,colorado springs,co,38.9386,-104.759,True,True,False,w/d in unit,off-street parking,False
+P-00378,7043958887,apartment,2050.0,1250.0,2,2.0,duluth / superior,mn,46.8373,-92.0087,True,True,False,no especifica,no especifica,False
+P-00379,7037116536,apartment,996.0,1150.0,2,2.5,tallahassee,fl,30.4478,-84.3211,True,True,False,w/d in unit,off-street parking,False
+P-00380,7024454497,duplex,1250.0,1250.0,3,1.5,anchorage / mat-su,ak,61.601,-149.451,False,False,False,w/d in unit,attached garage,False
+P-00381,7044602713,apartment,805.0,1957.0,4,4.5,corvallis/albany,or,44.5594,-123.292,True,True,False,w/d in unit,no especifica,False
+P-00382,7049429880,apartment,3660.0,1058.0,2,2.0,san diego,ca,32.9512,-117.237,True,True,False,w/d in unit,off-street parking,False
+P-00383,7031088469,house,2400.0,1700.0,3,1.5,milwaukee,wi,43.1409,-87.9073,True,True,False,w/d in unit,detached garage,True
+P-00384,7045230894,apartment,1162.0,774.0,1,1.0,phoenix,az,33.4875,-112.058,False,False,False,no especifica,no especifica,False
+P-00385,7048685166,apartment,1525.0,1128.0,2,2.0,milwaukee,wi,42.9244,-88.042,True,True,False,w/d in unit,attached garage,False
+P-00386,7048473426,apartment,1400.0,900.0,2,1.0,reno / tahoe,ca,38.917,-119.987,True,True,False,laundry on site,no especifica,True
+P-00387,7049160937,house,1195.0,1300.0,4,2.0,tampa bay area,fl,28.2107,-82.6985,True,False,False,w/d hookups,no especifica,False
+P-00388,7049108495,apartment,1030.0,752.0,1,1.0,charleston,sc,33.0185,-80.1756,False,False,False,no especifica,no especifica,False
+P-00389,7049158644,apartment,734.0,960.0,2,1.0,indianapolis,in,39.5551,-85.7758,True,True,False,laundry in bldg,off-street parking,False
+P-00390,7035359840,apartment,1850.0,1480.0,3,2.0,salem,or,45.0195,-123.021,False,True,False,w/d hookups,attached garage,False
+P-00391,7044579440,apartment,1810.0,1238.0,3,2.0,colorado springs,co,38.8533,-104.859,True,True,False,w/d in unit,street parking,False
+P-00392,7021224264,apartment,1099.0,1249.0,2,2.0,fayetteville,nc,35.0257,-78.9705,True,True,False,w/d in unit,no especifica,False
+P-00393,7037322958,apartment,424.0,1376.0,4,4.0,columbus,ga,32.4779,-84.898,False,False,False,no especifica,no especifica,True
+P-00394,7043898022,apartment,725.0,850.0,2,1.0,rochester,ny,43.0607,-77.2293,False,False,False,laundry on site,off-street parking,False
+P-00395,7036702069,apartment,745.0,700.0,1,1.0,rochester,mn,44.0472,-92.4925,True,True,False,laundry in bldg,off-street parking,False
+P-00396,7049936890,apartment,1855.0,780.0,1,1.0,sacramento,ca,38.6383,-121.507,True,True,False,w/d in unit,no especifica,True
+P-00397,7031591038,manufactured,999.0,1456.0,4,2.0,south bend / michiana,in,41.5848,-85.8581,True,True,False,w/d hookups,off-street parking,True
+P-00398,7025753974,manufactured,1310.0,1568.0,3,2.0,tyler / east TX,tx,32.419,-95.2106,True,True,False,w/d hookups,off-street parking,True
+P-00399,7051048747,apartment,1295.0,950.0,2,1.0,portland,or,45.4973,-122.853,True,True,False,w/d in unit,off-street parking,False
+P-00400,7018324187,condo,975.0,1674.0,4,1.5,tallahassee,fl,30.7844,-83.6821,True,True,False,no especifica,no especifica,False
